@@ -23,10 +23,10 @@ local color = {
 M.enable_scroll_bar = false
 -- M.need_tab_bar = false
 M.window_padding = {
-  left = 10,
-  right = 10,
-  top = 10,
-  bottom = 10,
+  left = 7,
+  right = 7,
+  top = 7,
+  bottom = 7,
 }
 M.opacity = 0.9
 M.colors = {
