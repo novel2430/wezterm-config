@@ -9,6 +9,7 @@ local config = {}
 config.colors = my_look.colors
 config.font = wezterm.font_with_fallback(my_font.font)
 config.font_size = my_font.font_size
+config.freetype_load_flags = my_font.freetype_load_flags
 config.window_background_opacity = my_look.opacity
 config.window_padding = my_look.window_padding
 config.enable_tab_bar = my_look.need_tab_bar
