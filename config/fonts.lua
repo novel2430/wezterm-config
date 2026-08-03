@@ -17,6 +17,6 @@ M.font = {
   -- Pixel sizes: [128]
   "Noto Color Emoji",
 }
-M.font_size = 14.5
+M.font_size = 15
 M.freetype_load_flags = 'NO_HINTING'
 return M
