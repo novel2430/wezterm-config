@@ -1,6 +1,6 @@
 local my_bar = require("config.bar")
 local M = {}
-local color = {
+local nord_like_color = {
   fg = '#eceff4',
   bg = '#2d2825',
   normal_1 = '#3b4252',
@@ -20,6 +20,31 @@ local color = {
   bright_7 = '#93ccdc',
   bright_8 = '#e7ecf4',
 };
+
+local breeze = {
+  fg = '#fcfcfc',
+  bg = '#232627',
+
+  normal_1 = '#232627',
+  normal_2 = '#ed1515',
+  normal_3 = '#11d116',
+  normal_4 = '#f67400',
+  normal_5 = '#1d99f3',
+  normal_6 = '#9b59b6',
+  normal_7 = '#1abc9c',
+  normal_8 = '#fcfcfc',
+
+  bright_1 = '#7f8c8d',
+  bright_2 = '#c0392b',
+  bright_3 = '#1cdc9a',
+  bright_4 = '#fdbc4b',
+  bright_5 = '#3daee9',
+  bright_6 = '#8e44ad',
+  bright_7 = '#16a085',
+  bright_8 = '#ffffff',
+};
+
+local color = breeze;
 M.enable_scroll_bar = false
 -- M.need_tab_bar = false
 M.window_padding = {

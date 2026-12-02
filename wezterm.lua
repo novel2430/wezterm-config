@@ -5,6 +5,12 @@ local my_settings = require("config.settings")
 local my_keys = require("config.keys")
 local my_bar = require("config.bar")
 local config = {}
+local mux = wezterm.mux
+
+-- wezterm.on('gui-startup', function(cmd)
+--   local tab, pane, window = mux.spawn_window(cmd or {})
+--   window:gui_window():maximize()
+-- end)
 
 config.colors = my_look.colors
 config.font = wezterm.font_with_fallback(my_font.font)
@@ -30,5 +36,6 @@ config.hide_tab_bar_if_only_one_tab = my_bar.hide_tab_bar_if_only_one_tab
 config.use_fancy_tab_bar = my_bar.use_fancy_tab_bar
 config.show_new_tab_button_in_tab_bar = my_bar.show_new_tab_button_in_tab_bar
 config.tab_bar_at_bottom = my_bar.tab_bar_at_bottom
+
 
 return config
